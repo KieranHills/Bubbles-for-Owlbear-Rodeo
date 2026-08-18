@@ -4,6 +4,9 @@ import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 
 export default defineConfig({
+  // Use relative asset URLs so the built extension works when hosted at a
+  // GitHub Pages project path as well as at the root of a custom domain.
+  base: "./",
   plugins: [react()],
   build: {
     rollupOptions: {
