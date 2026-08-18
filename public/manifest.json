@@ -4,13 +4,13 @@
   "manifest_version": 1,
   "author": "KieranHills (fork of Seamus Finlayson)",
   "homepage_url": "https://github.com/KieranHills/Bubbles-for-Owlbear-Rodeo",
-  "icon": "/logo.png",
-  "background_url": "/src/background/background.html",
+  "icon": "./logo.png",
+  "background_url": "./src/background/background.html",
   "description": "Health Bars and Armor Class for your D&D adventures!",
   "action": {
     "title": "Stat Bubbles for D&D (Community Fix)",
-    "icon": "/status.svg",
-    "popover": "/src/action/action.html",
+    "icon": "./status.svg",
+    "popover": "./src/action/action.html",
     "height": 522,
     "width": 450
   }
